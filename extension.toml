@@ -2,5 +2,6 @@ id      = "yaml"
 name    = "YAML"
 version = "0.1.0"
 about   = "YAML: coloring, the language server and format"
+mide    = "0.3.0"
 api     = 1
 runs    = ["yaml-language-server", "prettier"]
